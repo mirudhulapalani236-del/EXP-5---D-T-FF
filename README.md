@@ -7,6 +7,7 @@ A D Flip-Flop (Data / Delay Flip-Flop) is an edge-triggered sequential element t
 A T Flip-Flop (Toggle Flip-Flop) is an edge-triggered sequential element whose output toggles (complements) on every active clock edge when the toggle input T is high, and holds its previous state when T is low. It is widely used in counter and frequency-divider circuits.
 Both flip-flops used here are also provided with an active-high asynchronous reset that forces Q to 0 irrespective of the clock.
 ## Boolean / Characteristic Equations
+
 ### D Flip-Flop
 Q(next) = D
 ### T Flip-Flop
